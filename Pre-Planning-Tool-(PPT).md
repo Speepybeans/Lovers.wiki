@@ -1,4 +1,8 @@
 # Pre-Planning Tool (PPT)
+
+On player (TAB).button_up the PPT tells PPT.ui to become visible (entering incognita mode in invisible inc, snappy to minimize time waste) and creates a new instance of CharacterData to modify so that the old version is safe and can be accessed if player decides to take no action.  
+
+
 - Any character during battle: Node2D, if TAB_already_pressed = false, on button_up from TAB, activate PPT_ui. Each player can access the PPT individually. 
 - while in the PPT cards can be dragged from the player hand's into an action_queue:VBoxContainer, in the order of the player's choosing.
 - PPT.ui includes a display of estimated produced effects of the current action_queue. 
