@@ -1,6 +1,6 @@
 # Core Mechanics
 
 ## Combat
-- [Turns/Phases](Turns-Phases)
+- [Turns/Rounds/Phases](Turns-Rounds-Phases)
 - [Pre-Planning](Pre-Planning)
 
