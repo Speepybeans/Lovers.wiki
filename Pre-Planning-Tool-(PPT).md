@@ -1,6 +1,6 @@
 # Pre-Planning Tool (PPT)
 - Any character during battle: Node2D, if TAB_already_pressed = false, on button_up from TAB, activate PPT_ui. Each player can access the PPT individually. 
-- while in the PPT cards can be dragged from the player hand's into an action_queue, in the order of the player's choosing.
+- while in the PPT cards can be dragged from the player hand's into an action_queue:VBoxContainer, in the order of the player's choosing.
 - PPT.ui includes a display of estimated produced effects of the current action_queue. 
 - activating PPT action_queue does not end the turn however neither player can play a card or change the current PPT while action_queue is active.
 
