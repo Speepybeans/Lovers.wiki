@@ -5,7 +5,7 @@
 - activating PPT action_queue does not end the turn however neither player can play a card or change the current PPT while action_queue is active.
 - cards dragged into the PPT action_queue are displayed as an icon in the initiative queue. By default, cards are displayed in the order they were dragged into the queue however they can be moved around freely before action_queue is active.
 
-- PPT.ui updates at runtime over the top of battle.ui in response to cards dragged into the PPT_action_queue:
+PPT.ui updates at runtime over the top of battle.ui in response to cards dragged into the PPT_action_queue:
 * energy / action points
 * cards in hand
 * cards in discard
