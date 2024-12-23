@@ -1,11 +1,11 @@
-## Pre-Planning Tool (PPT)
+# Pre-Planning Tool (PPT)
 - Any character during battle: Node2D, if TAB_already_pressed = false, on button_up from TAB, activate PPT_ui. Each player can access the PPT individually. 
 - while in the PPT cards can be dragged from the player hand's into an action_queue, in the order of the player's choosing.
 - PPT.ui includes a display of estimated produced effects of planned event. 
 - activating PPT action_queue does not end the turn however neither player can play a card or change the current PPT while action_queue is active.
 - cards dragged into the PPT action_queue are displayed as an icon in the initiative queue. By default, cards are displayed in the order they were dragged into the queue however they can be moved around freely before action_queue is active.
 
-# PPT.UI
+## PPT.UI
 PPT.ui updates parameters at runtime over the top of battle.ui and in response to cards or effects that are dragged into or out of the PPT_action_queue.
 
 **PPT.ui Parameters** 
