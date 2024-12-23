@@ -22,6 +22,7 @@ PPT emits signal Update, overlays battle.ui and connects to PPT.ui parameters to
 * items
 * 
 
+## Character Specific Interactions
 
 PPT creates an estimate of how much damage the current action queue will do to each enemy it targets
 
@@ -41,5 +42,3 @@ DATA PRODUCED
 DATA NEEDED
 LINES OF COMMUNICATION
 PAIN POINTS
-
-#UI
