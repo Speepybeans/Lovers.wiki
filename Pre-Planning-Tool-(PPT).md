@@ -10,6 +10,7 @@
 
 ## PPT.UI
 PPT emits signal Update, overlays battle.ui and connects to PPT.ui parameters to update them @ runtime via input from the PPT_action_queue
+
 **PPT.ui Parameters** 
 * energy / action points
 * cards in hand
