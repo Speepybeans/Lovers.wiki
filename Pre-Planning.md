@@ -5,11 +5,10 @@
 - activating PPT action_queue does not end the turn however neither player can play a card or change the current PPT while action_queue is active.
 - cards dragged into the PPT action_queue are displayed as an icon in the initiative queue. By default, cards are displayed in the order they were dragged into the queue however they can be moved around freely before action_queue is active along the action_queue and back to card_pile or hand. 
 - as cards or effects are dragged into the action_queue, PPT calculates and subtracts needed resources from a new instance of player's current resources and displays the result as an overlay ontop of battle.ui via PPT.UI. 
-* a "Strike" card that costs 20 gold to play is placed into the action_queue -> PPT or battle creates var character_data = CharacterData.new, subtracts 20 from CharacterData.new Gold, reparents this instance of "Strike" from hand to the action_queue, adds the damage of "Strike" before modifiers to PPT_damage_estimate.    
+- a "Strike" card that costs 20 gold to play is placed into the action_queue -> PPT or battle creates var character_data = CharacterData.new, subtracts 20 from CharacterData.new Gold, reparents this instance of "Strike" from hand to the action_queue, adds the damage of "Strike" before modifiers to PPT_damage_estimate.    
 
 ## PPT.UI
-PPT.ui updates parameters at runtime over the top of battle.ui and in response to cards or effects that are dragged into or out of the PPT_action_queue.
-
+PPT emits signal Update, overlays battle.ui and connects to PPT.ui parameters to update them during runtime via the PPT_action_queue
 **PPT.ui Parameters** 
 * energy / action points
 * cards in hand
