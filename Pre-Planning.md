@@ -5,6 +5,7 @@
 ![Fallout 1: Targeted Shot](https://www.fallout.one/pictures/fallout-1-targeting.webp)
 
 Fallout 1: Targeted Shot 
+
 ![Fallout 3: V.A.T.S.](https://www.wikihow.com/images/thumb/d/d5/Use-V.A.T.S-in-Fallout-3-Step-2-Version-2.jpg/v4-460px-Use-V.A.T.S-in-Fallout-3-Step-2-Version-2.jpg.webp)
 Fallout 3: V.A.T.S. 
 
