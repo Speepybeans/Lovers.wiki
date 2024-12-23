@@ -1,7 +1,6 @@
 Emotion(s): love
 
 Is there love in Cyberpunk?
-
 Is love worth it in Cyberpunk?
 
 **Is love worth the cost?**
