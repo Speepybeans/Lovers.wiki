@@ -8,7 +8,7 @@
 - a "Strike" card that costs 20 gold to play is placed into the action_queue -> PPT or battle creates var character_data = CharacterData.new, subtracts 20 from CharacterData.new Gold, reparents this instance of "Strike" from hand to the action_queue, adds the damage of "Strike" before modifiers to PPT_damage_estimate.    
 
 ## PPT.UI
-PPT emits signal Update, overlays battle.ui and connects to PPT.ui parameters to update them during runtime via the PPT_action_queue
+PPT emits signal Update, overlays battle.ui and connects to PPT.ui parameters to update them @ runtime via input from the PPT_action_queue
 **PPT.ui Parameters** 
 * energy / action points
 * cards in hand
