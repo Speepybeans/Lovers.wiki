@@ -21,7 +21,7 @@ PPT emits signal Update, overlays battle.ui and connects to PPT.ui parameters to
 * exhausted cards
 * relics
 * items
-* active action_queue button
+* activate action_queue button
 
 ## Character Specific Interactions
 
