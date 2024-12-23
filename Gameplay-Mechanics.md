@@ -2,5 +2,5 @@
 
 ## Combat
 - [Turns/Rounds/Phases](Turns-Rounds-Phases)
-- [Pre-Planning](Pre-Planning)
+- [Pre-Planning-Tool-(PPT)](Pre-Planning-Tool-(PPT))
 
