@@ -21,10 +21,10 @@ PPT.ui updates parameters at runtime over the top of battle.ui and in response t
 * 
 
 
-- PPT creates an estimate of how much damage the current action queue will do to each enemy it targets
+PPT creates an estimate of how much damage the current action queue will do to each enemy it targets
 
-- PPT_ui appears over the current battle scene and applies a filter to the current scene
-- PPT_ui filter includes green coloring visual artifacting like older computer monitors. green retro computer targeting. Battle scene is still visible underneath but may warp with artificating. - 
+PPT_ui appears over the current battle scene and applies a filter to the current scene
+PPT_ui filter includes green coloring visual artifacting like older computer monitors. green retro computer targeting. Battle scene is still visible underneath but may warp with artificating. - 
 
 _Fallout 1: Targeted Shot_
 
