@@ -1,4 +1,4 @@
-[Pain-Points](Pain-Points)
+- [Pain-Points](Pain-Points)
 
 Waiting / dead air: 
 - Waiting for enemies to do move animations
