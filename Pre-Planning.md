@@ -1,12 +1,24 @@
 ## Pre-Planning Tool (PPT)
-- anytime time during a player-turn, press TAB to activate PPT_ui. Each player can access the PPT individually. 
-- while in the PPT cards can be dragged from the player hand's into the initiative queue, in the order of the player's choosing
-- PPT.ui updates at runtime in response to cards dragged into the initiative order:
+- Any character during battle: Node2D, if TAB_already_pressed = false, on button_up from TAB, activate PPT_ui. Each player can access the PPT individually. 
+- while in the PPT cards can be dragged from the player hand's into an action_queue, in the order of the player's choosing.
+- PPT.ui includes a display of estimated produced effects of planned event. 
+- activating PPT action_queue does not end the turn however neither player can play a card or change the current PPT while action_queue is active.
+- cards dragged into the PPT
+
+- PPT.ui updates at runtime over the top of battle.ui in response to cards dragged into the PPT_action_queue:
 * energy / action points
 * cards in hand
 * cards in discard
 * block (ENEMY, PLAYER)
 * HP (ENEMY, PLAYER)
+* PPT_damage_estimate
+* exhausted cards
+* relics
+* items
+* 
+
+
+- PPT creates an estimate of how much damage the current action queue will do to each enemy it targets
 
 - PPT_ui appears over the current battle scene and applies a filter to the current scene
 - PPT_ui filter includes green coloring visual artifacting like older computer monitors. green retro computer targeting. Battle scene is still visible underneath but may warp with artificating. - 
