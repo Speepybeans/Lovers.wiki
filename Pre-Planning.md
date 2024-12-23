@@ -6,9 +6,9 @@
 - cards dragged into the PPT action_queue are displayed as an icon in the initiative queue. By default, cards are displayed in the order they were dragged into the queue however they can be moved around freely before action_queue is active.
 
 # PPT.UI
-- PPT.ui updates parameters at runtime over the top of battle.ui and in response to cards or effects that are dragged into or out of the PPT_action_queue.
+PPT.ui updates parameters at runtime over the top of battle.ui and in response to cards or effects that are dragged into or out of the PPT_action_queue.
 
-PPT.ui Parameters 
+**PPT.ui Parameters** 
 * energy / action points
 * cards in hand
 * cards in discard
