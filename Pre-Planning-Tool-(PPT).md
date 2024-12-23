@@ -23,8 +23,6 @@ PPT emits signal Update, overlays battle.ui and connects to PPT.ui parameters to
 * items
 * activate action_queue button
 
-## Character Specific Interactions
-
 PPT creates an estimate of how much damage the current action queue will do to each enemy it targets
 
 PPT_ui appears over the current battle scene and applies a filter to the current scene
@@ -37,6 +35,10 @@ _Fallout 1: Targeted Shot_
 _Fallout 3: V.A.T.S._
 
 ![Fallout 3: V.A.T.S.](https://www.wikihow.com/images/thumb/d/d5/Use-V.A.T.S-in-Fallout-3-Step-2-Version-2.jpg/v4-460px-Use-V.A.T.S-in-Fallout-3-Step-2-Version-2.jpg.webp)
+
+## Character Specific Interactions
+
+
 
 KEY FEATURES
 DATA PRODUCED
