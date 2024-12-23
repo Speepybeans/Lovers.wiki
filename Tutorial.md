@@ -7,6 +7,7 @@ Is love worth it in Cyberpunk?
 **Is love worth the cost?**
 
 what is the cost to doing love in Cyberpunk? what is the cost of doing love IRL?
+
 everything is an exchange in Cyberpunk, everything is transactional
 
 -------------------------------------------
