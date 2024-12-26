@@ -8,6 +8,7 @@ Utility cards and powers bought as skill chips in booster packs.
 
 Themed cards which alter player models when played or give flashy/snappy feedback similar to playing a balatro hand. 
 limited use themed cards which remove themselves from the deck after an amount of plays 
+Bond cards : "minted" by lover, granted from events, from accomplishing in game goals, from relationship increasing/decreasing. 
 
 passive cards / powers are fun because : 
 * they are infrequent throughout the greater card pool
