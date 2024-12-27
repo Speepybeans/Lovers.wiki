@@ -7,4 +7,10 @@
 * the narrative is incorporated with mechanics
 
 
+# Core Themes : 
+* Fictional/Abstract : 
+* Ludic/Symbolic/Representative : 
+* Psychological/Simulation : 
+
+
 Design by Subtraction - (Removes things that do not reinforce the game's core theme of _roguelite co-op Cyberpunk love-story deckbuilder_)
