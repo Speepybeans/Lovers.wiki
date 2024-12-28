@@ -1,1 +1,1 @@
--[Relic Effects](Relic Effects)
+-[Relic Effects] (Relic Effects)
