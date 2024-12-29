@@ -1,7 +1,6 @@
-Home (Index Page):
+Home
 
 Overview of the project.
-Links to all major sections (use a bulleted list).
 
 
 # Game Design Document
