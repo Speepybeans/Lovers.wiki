@@ -1,7 +1,9 @@
 # Core Mechanics
 
-## Emotions
-- [Hope](Hope)
+## Character
+Emotions
+* - [Hope](Hope)
+- [Gender-Change](Gender-Change)
 
 ## Battle
 - [Pre-Planning-Tool-(PPT)](Pre-Planning-Tool-(PPT))
