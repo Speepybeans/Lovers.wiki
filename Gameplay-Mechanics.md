@@ -1,8 +1,9 @@
 # Core Mechanics
 
 ## Character
-Emotions
+**Emotions**
 * - [Hope](Hope)
+
 - [Gender-Change](Gender-Change)
 
 ## Battle
