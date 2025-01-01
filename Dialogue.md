@@ -10,6 +10,9 @@ Simulative : Emotion in scene ideally matches what we want the player to feel.
 ![image](https://github.com/user-attachments/assets/09ab5964-fb9a-4ff1-8dd4-a82ed1adc853)
 MGS
 
+![image](https://github.com/user-attachments/assets/7cdb23a2-6415-41ef-be90-3d8412848bea)
+Cyberpunk: 2077
+
 * **Meaning :** 
 
 Dialogue begins --> Show Available Options based on card-tags in deck --> skill check --> show result -->  
