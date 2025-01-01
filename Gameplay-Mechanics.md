@@ -13,3 +13,6 @@
 ## Cards
 - [Card-Types](Card-Types)
 
+## Narrative
+- [Dialogue](Dialogue)
+
