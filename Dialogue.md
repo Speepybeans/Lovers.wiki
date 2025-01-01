@@ -11,6 +11,7 @@ Simulative : Emotion in scene ideally matches what we want the player to feel.
 MGS
 
 ![image](https://github.com/user-attachments/assets/7cdb23a2-6415-41ef-be90-3d8412848bea)
+![image](https://github.com/user-attachments/assets/6d6cafe0-8936-4819-8ab2-9f4d5cd5efce)
 Cyberpunk: 2077
 
 * **Meaning :** 
