@@ -8,4 +8,4 @@ Simulative : Emotion in scene ideally matches what we want the player to feel.
 * **Mechanic :** 
 * **Meaning :** 
 
-Dialogue begins -> Show Available Options based on card-tags in deck -> skill check -> show result ->  
+Dialogue begins --> Show Available Options based on card-tags in deck --> skill check --> show result -->  
