@@ -10,7 +10,9 @@
 
 ## Cards
 - [Card-Types](Card-Types)
-- [Drawing](Drawing)
+- [Card-Piles](Card-Piles)
+- [Draw](Draw)
+- [Discard](Discard)
 
 ## Narrative
 - [Dialogue](Dialogue)
