@@ -17,7 +17,7 @@
 ## Narrative
 - [Dialogue](Dialogue)
 
-##Items
+## Items
 - [Battle-Gear](Battle-Gear)
 - [Cyberware](Cyberware)
 
