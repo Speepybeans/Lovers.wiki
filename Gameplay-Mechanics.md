@@ -1,7 +1,6 @@
 # Core Mechanics
 
 ## Character
-- [Hope](Hope)
 
 
 ## Battle
