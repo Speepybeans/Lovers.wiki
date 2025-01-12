@@ -3,7 +3,7 @@ Home
 Overview of the project.
 
 
-# Game Design Document
+# Lovers Game Design Document
 Welcome to the official in-progress game design document for "Lovers".
 
 ## Table of Contents
