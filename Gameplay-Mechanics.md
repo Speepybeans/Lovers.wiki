@@ -19,5 +19,5 @@
 - [Battle-Gear](Battle-Gear)
 - [Cyberware](Cyberware)
 
-# Extra
+# Extra Mechanics
 - [Gender-Change](Gender-Change)
