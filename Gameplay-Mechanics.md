@@ -25,7 +25,7 @@
 
 ## Effects
 - [Cyberpsychosis](Cyberpsychosis)
-- [Addiction: XYZ](Addiction: XYZ)
+- [Addiction-XYZ](Addiction-XYZ)
 
 
 
