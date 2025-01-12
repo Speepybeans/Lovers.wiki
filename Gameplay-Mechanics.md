@@ -21,7 +21,11 @@
 - [Battle-Gear](Battle-Gear)
 - [Cyberware](Cyberware)
 - [Drugs](Drugs)
-- [Consumables](Consumables) 
+- [Consumables](Consumables)
+
+## Effects
+- [Cyberpsychosis](Cyberpsychosis)
+- [Addiction: XYZ](Addiction: XYZ)
 
 
 
