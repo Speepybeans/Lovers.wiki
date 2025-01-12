@@ -20,6 +20,7 @@
 ## Items
 - [Battle-Gear](Battle-Gear)
 - [Cyberware](Cyberware)
+- [Consumables](Consumables) 
 
 
 
