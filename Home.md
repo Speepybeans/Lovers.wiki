@@ -4,7 +4,7 @@ Overview of the project.
 
 
 # Game Design Document
-Welcome to the official game design document for **[Game Name]**.
+Welcome to the official in-progress game design document for "Lovers".
 
 ## Table of Contents
 - [Overview](Overview)
