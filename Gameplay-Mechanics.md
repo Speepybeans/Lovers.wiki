@@ -12,7 +12,12 @@
 
 ## Cards
 - [Card-Types](Card-Types)
+- [Drawing](Drawing)
 
 ## Narrative
 - [Dialogue](Dialogue)
+
+##Items
+- [Battle-Gear](Battle-Gear)
+- [Cyberware](Cyberware)
 
