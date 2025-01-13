@@ -13,6 +13,7 @@
 - [Card-Piles](Card-Piles)
 - [Draw](Draw)
 - [Discard](Discard)
+- [Hand](Hand)
 
 ## Narrative
 - [Dialogue](Dialogue)
