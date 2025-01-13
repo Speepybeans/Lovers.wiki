@@ -1,4 +1,4 @@
-# Phases
+## Phases
 1. Setup (1 time at the start of encounter)
 1. Round Start
 1. Draw
