@@ -1,3 +1,3 @@
 # Consumables
 ## Grenades
-* [Analysis Grenade](Analysis Grenade)
+* [Analysis-Grenade](Analysis-Grenade)
